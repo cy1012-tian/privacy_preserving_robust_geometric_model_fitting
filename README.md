@@ -1,0 +1,2 @@
+# privacy_preserving_robust_geometric_model_fitting
+面向隐私保护的鲁棒几何模型拟合方法设计与实现，包含多结构几何模型拟合、中间量扰动、偏好矩阵加噪及直线、平面、单应模型实验代码。
